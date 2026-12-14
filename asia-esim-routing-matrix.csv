@@ -1,0 +1,17 @@
+code,destination,countries_count,local_carriers,network_generation,exit_ip_regions,avoids_hk_mo_cn_exit,hotspot_supported,plans_count,starting_price_usd,reference_10gb_usd,reference_20gb_usd,source_url
+jp,Japan,1,IIJ; KDDI au; NTT docomo; SoftBank,5G/4G,Japan; Singapore,True,True,39,2.99,11.99,23.49,https://www.uyosim.com/en/esim/japan
+cn,China (Mainland),1,China Mobile; China Telecom; China Unicom,5G/4G,United Kingdom; Singapore,True,True,39,2.99,12.99,27.49,https://www.uyosim.com/en/esim/china
+kr,South Korea,1,LG U+; SK Telecom,5G/4G,Singapore,True,True,16,2.99,11.99,27.49,https://www.uyosim.com/en/esim/south-korea
+th,Thailand,1,AIS; TrueMove H; dtac,5G/4G,United Kingdom; Indonesia; Singapore,True,True,40,2.99,9.49,16.99,https://www.uyosim.com/en/esim/thailand
+sg,Singapore,1,StarHub,5G/4G,Singapore,True,True,15,2.99,13.49,20.49,https://www.uyosim.com/en/esim/singapore
+my,Malaysia,1,CelcomDigi; Maxis; U Mobile,5G/4G,Malaysia; Singapore,True,True,40,2.99,6.99,10.99,https://www.uyosim.com/en/esim/malaysia
+id,Indonesia (incl. Bali),1,Indosat; Smartfren; Telkomsel; XL Axiata,5G/4G,United Kingdom; Singapore,True,True,40,2.99,14.99,28.99,https://www.uyosim.com/en/esim/indonesia
+hk,Hong Kong,1,3HK (H3G); CSL; SmarTone,5G/4G,Indonesia; Singapore,True,True,49,2.99,15.49,12.99,https://www.uyosim.com/en/esim/hong-kong
+mo,Macau,1,CTM,5G/4G,Indonesia; Singapore,True,True,31,2.99,15.49,22.49,https://www.uyosim.com/en/esim/macau
+tw,Taiwan,1,Taiwan Mobile,5G/4G,Singapore,True,True,30,3.99,15.49,25.49,https://www.uyosim.com/en/esim/taiwan
+cn_hk_mo,Greater China (CN + HK + MO),3,Tier-1 local partner networks,5G/4G,Singapore,True,True,31,4.49,18.49,28.49,https://www.uyosim.com/en/esim/china-hong-kong-macau
+cn_jp_kr,East Asia (CN + JP + KR),3,Tier-1 local partner networks,5G/4G,Singapore,True,True,31,4.99,21.49,32.49,https://www.uyosim.com/en/esim/east-asia
+asia,Asia Regional (30 Countries),30,Tier-1 local partner networks,5G/4G,United Kingdom; Singapore,True,True,31,3.99,22.49,37.49,https://www.uyosim.com/en/esim/asia
+eu,Europe Regional (35 Countries),35,A1; Orange; Proximus; Three; Vodafone,5G/4G,France; United Kingdom; Netherlands,True,True,3,11.49,17.49,28.49,https://www.uyosim.com/en/esim/europe
+us,United States,1,AT&T; Verizon,5G/4G,United States,True,True,3,13.49,17.49,27.49,https://www.uyosim.com/en/esim/usa
+global,Global (117 Countries),117,AT&T; NTT docomo; Optus; Orange; Vodafone,5G/4G,United Kingdom,True,True,3,34.49,58.49,90.99,https://www.uyosim.com/en/esim/global
