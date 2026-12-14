@@ -1,0 +1,9 @@
+carrier,country,pass_name,published_rate,est_10_day_usd,est_14_day_usd,notes
+"AT&T","United States","International Day Pass","US$12 / day (capped at 10 days per billing cycle; +$6/day extra line)","120","120","Uses your domestic plan allowance; trips spanning two billing cycles can trigger up to 20 billed days."
+"Verizon","United States","TravelPass","US$12 / day per line","120","168","High-speed data capped at 2 GB/day (then 3G speed); charged automatically whenever data/SMS/call triggers."
+"T-Mobile","United States","International Pass (High-Speed)","US$5 / 1d (512 MB) · US$35 / 10d (5 GB) · US$50 / 30d (15 GB)","50","50","Many plans include slow 256 kbps roaming; full 5G/4G speed requires buying an International Pass."
+"Rogers","Canada","Roam Like Home (International)","CA$15 / day (~US$11/day, up to 20 days/cycle)","110","154","Billed per 24-hour calendar day in Eastern Time; 10-day Asia trip costs ~CA$150 (~US$110) per line."
+"Bell / Telus","Canada","Roam Better / Easy Roam","CA$16 / day (~US$11.50/day, up to 20 days/cycle)","115","161","Triggers automatically on first KB of roaming data; 14-day trip exceeds CA$220 (~US$160) per traveler."
+"Telstra","Australia","International Day Pass (Zone 2 Asia)","AU$10 / day (~US$6.50/day · 2 GB/day)","65","91","Includes 2 GB/day before extra AU$10 top-ups; 14-day trip costs AU$140 (~US$91) per line."
+"Vodafone UK","United Kingdom","Roam Further (Zone C/D Asia)","£7.39–£7.85 / day (~US$9.50/day)","95","133","Daily fee applies across most Asian destinations outside Europe; 10 days costs ~£75 (~US$95)."
+"EE UK","United Kingdom","Roam Abroad / Rest of World Pass","£7.20 / day (~US$9.00/day)","90","126","Rest-of-world daily roaming add-on for Japan, China, Thailand, Korea, and Singapore."

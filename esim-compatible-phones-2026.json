@@ -1,0 +1,732 @@
+{
+  "updated": "2026-12-14",
+  "total_models": 145,
+  "interactive_checker": "https://www.uyosim.com/en/compatibility",
+  "devices": [
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone XR",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone XS",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone XS Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 11",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 11 Pro",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 11 Pro Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone SE (2nd generation)",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone SE (3rd generation)",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 12 mini",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 12",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 12 Pro",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 12 Pro Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 13 mini",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 13",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 13 Pro",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 13 Pro Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 14",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 14 Plus",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 14 Pro",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 14 Pro Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 15",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 15 Plus",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 15 Pro",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 15 Pro Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 16",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 16 Plus",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 16 Pro",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 16 Pro Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 16e",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 17",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 17 Pro",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone 17 Pro Max",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPhone",
+      "model": "iPhone Air",
+      "regional_caveat": "chinaIphone"
+    },
+    {
+      "brand": "Apple iPad (Wi-Fi + Cellular)",
+      "model": "iPad Pro 11-inch (1st generation and later)",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Apple iPad (Wi-Fi + Cellular)",
+      "model": "iPad Pro 12.9-inch (3rd generation and later)",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Apple iPad (Wi-Fi + Cellular)",
+      "model": "iPad Pro 13-inch (M4 and later)",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Apple iPad (Wi-Fi + Cellular)",
+      "model": "iPad Air (3rd generation and later)",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Apple iPad (Wi-Fi + Cellular)",
+      "model": "iPad (7th generation and later)",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Apple iPad (Wi-Fi + Cellular)",
+      "model": "iPad mini (5th generation and later)",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 3",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 3 XL",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 3a",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 3a XL",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 4",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 4 XL",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 4a",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 4a 5G",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 5",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 5a",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 6",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 6 Pro",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 6a",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 7",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 7 Pro",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 7a",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 8",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 8 Pro",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 8a",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 9",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 9 Pro",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 9 Pro XL",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 9 Pro Fold",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 9a",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 10",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 10 Pro",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 10 Pro XL",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel 10 Pro Fold",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Google Pixel",
+      "model": "Pixel Fold",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S20",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S20+",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S20 Ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S21",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S21+",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S21 Ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S21 FE",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S22",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S22+",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S22 Ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S23",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S23+",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S23 Ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S23 FE",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S24",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S24+",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S24 Ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S24 FE",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S25",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S25+",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S25 Ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy S25 Edge",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Note 20",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Note 20 Ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Flip",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Flip3",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Flip4",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Flip5",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Flip6",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Flip7",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Fold2",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Fold3",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Fold4",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Fold5",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Fold6",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy Z Fold7",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy A54 5G",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy A55 5G",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Samsung Galaxy",
+      "model": "Galaxy A35 5G",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "razr (2019)",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "razr 5G",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "razr 40",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "razr 40 ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "razr 50",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "razr 50 ultra",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "edge 40",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "edge 40 pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "edge 50 pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Motorola",
+      "model": "edge+ (2023)",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12T Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13T",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13T Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14T",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14T Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "OPPO",
+      "model": "Find X3 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "OPPO",
+      "model": "Find X5",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "OPPO",
+      "model": "Find X5 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "OPPO",
+      "model": "Find N2 Flip",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Huawei",
+      "model": "P40",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Huawei",
+      "model": "P40 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Huawei",
+      "model": "Mate 40 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 1 IV",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 5 IV",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 10 IV",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 1 V",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 5 V",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 10 V",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 1 VI",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Sony Xperia",
+      "model": "Xperia 10 VI",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Honor",
+      "model": "Magic4 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Honor",
+      "model": "Magic5 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Honor",
+      "model": "Magic6 Pro",
+      "regional_caveat": "regionNote"
+    },
+    {
+      "brand": "Fairphone",
+      "model": "Fairphone 4",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    },
+    {
+      "brand": "Fairphone",
+      "model": "Fairphone 5",
+      "regional_caveat": "carrier_unlocked_with_eid"
+    }
+  ]
+}

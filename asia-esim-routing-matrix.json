@@ -1,424 +1,325 @@
 {
-  "dataset": "Asia & Global Travel eSIM Local Carrier & Exit-IP Routing Reference",
-  "updated_at": "2026-12-15",
-  "total_plans_indexed": 441,
-  "live_json_feed": "https://www.uyosim.com/api/public/plans-feed",
-  "coverage_directory": "https://www.uyosim.com/en/coverage",
-  "license": "MIT",
-  "corridors": [
+  "updated": "2026-12-14",
+  "total_plans": 441,
+  "source": "https://www.uyosim.com/en/tools/exit-ip-matrix",
+  "destinations": [
     {
-      "code": "jp",
-      "destination": "Japan",
-      "countries_count": 1,
-      "local_carriers": [
-        "IIJ",
-        "KDDI au",
-        "NTT docomo",
-        "SoftBank"
+      "slug": "china",
+      "destination": "China",
+      "active_plans": 39,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "China Mobile",
+        "China Unicom",
+        "China Telecom"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "verified_exit_ips": [
+        "GB",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/china"
+    },
+    {
+      "slug": "japan",
+      "destination": "Japan",
+      "active_plans": 39,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 10.99,
+      "local_operators": [
+        "NTT Docomo",
+        "KDDI/au",
+        "SoftBank",
+        "IIJ"
+      ],
+      "verified_exit_ips": [
         "JP",
         "SG"
       ],
-      "exit_ip_regions": [
-        "Japan",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 39,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 11.99,
-      "reference_20gb_usd": 23.49,
-      "source_url": "https://www.uyosim.com/en/esim/japan"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/japan"
     },
     {
-      "code": "cn",
-      "destination": "China (Mainland)",
-      "countries_count": 1,
-      "local_carriers": [
-        "China Mobile",
-        "China Telecom",
-        "China Unicom"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "GB",
-        "SG"
-      ],
-      "exit_ip_regions": [
-        "United Kingdom",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 39,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 12.99,
-      "reference_20gb_usd": 27.49,
-      "source_url": "https://www.uyosim.com/en/esim/china"
-    },
-    {
-      "code": "kr",
-      "destination": "South Korea",
-      "countries_count": 1,
-      "local_carriers": [
-        "LG U+",
-        "SK Telecom"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "SG"
-      ],
-      "exit_ip_regions": [
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 16,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 11.99,
-      "reference_20gb_usd": 27.49,
-      "source_url": "https://www.uyosim.com/en/esim/south-korea"
-    },
-    {
-      "code": "th",
+      "slug": "thailand",
       "destination": "Thailand",
-      "countries_count": 1,
-      "local_carriers": [
+      "active_plans": 40,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 9.49,
+      "local_operators": [
         "AIS",
-        "TrueMove H",
-        "dtac"
+        "DTAC",
+        "TrueMove H"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "GB",
+      "verified_exit_ips": [
+        "ID",
+        "SG",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/thailand"
+    },
+    {
+      "slug": "south-korea",
+      "destination": "South Korea",
+      "active_plans": 16,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "SKTelecom",
+        "LG Uplus"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/south-korea"
+    },
+    {
+      "slug": "singapore",
+      "destination": "Singapore",
+      "active_plans": 15,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 13.49,
+      "local_operators": [
+        "Starhub"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/singapore"
+    },
+    {
+      "slug": "taiwan",
+      "destination": "Taiwan",
+      "active_plans": 30,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 15.49,
+      "local_operators": [
+        "Taiwan Mobile"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/taiwan"
+    },
+    {
+      "slug": "hong-kong",
+      "destination": "Hong Kong",
+      "active_plans": 49,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 10.99,
+      "local_operators": [
+        "H3G",
+        "csl",
+        "SmarTone"
+      ],
+      "verified_exit_ips": [
         "ID",
         "SG"
       ],
-      "exit_ip_regions": [
-        "United Kingdom",
-        "Indonesia",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 40,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 9.49,
-      "reference_20gb_usd": 16.99,
-      "source_url": "https://www.uyosim.com/en/esim/thailand"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/hong-kong"
     },
     {
-      "code": "sg",
-      "destination": "Singapore",
-      "countries_count": 1,
-      "local_carriers": [
-        "StarHub"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "slug": "vietnam",
+      "destination": "Vietnam",
+      "active_plans": 31,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 22.49,
+      "local_operators": [],
+      "verified_exit_ips": [
+        "GB",
         "SG"
       ],
-      "exit_ip_regions": [
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 15,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 13.49,
-      "reference_20gb_usd": 20.49,
-      "source_url": "https://www.uyosim.com/en/esim/singapore"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/vietnam"
     },
     {
-      "code": "my",
+      "slug": "malaysia",
       "destination": "Malaysia",
-      "countries_count": 1,
-      "local_carriers": [
-        "CelcomDigi",
+      "active_plans": 40,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 6.99,
+      "local_operators": [
+        "U Mobile",
         "Maxis",
-        "U Mobile"
+        "CelcomDigi"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "verified_exit_ips": [
         "MY",
         "SG"
       ],
-      "exit_ip_regions": [
-        "Malaysia",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 40,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 6.99,
-      "reference_20gb_usd": 10.99,
-      "source_url": "https://www.uyosim.com/en/esim/malaysia"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/malaysia"
     },
     {
-      "code": "id",
-      "destination": "Indonesia (incl. Bali)",
-      "countries_count": 1,
-      "local_carriers": [
-        "Indosat",
-        "Smartfren",
-        "Telkomsel",
-        "XL Axiata"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "slug": "asia",
+      "destination": "Asia Multi-Country",
+      "active_plans": 31,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 22.49,
+      "local_operators": [],
+      "verified_exit_ips": [
         "GB",
         "SG"
       ],
-      "exit_ip_regions": [
-        "United Kingdom",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 40,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 14.99,
-      "reference_20gb_usd": 28.99,
-      "source_url": "https://www.uyosim.com/en/esim/indonesia"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/asia"
     },
     {
-      "code": "hk",
-      "destination": "Hong Kong",
-      "countries_count": 1,
-      "local_carriers": [
-        "3HK (H3G)",
-        "CSL",
-        "SmarTone"
+      "slug": "indonesia",
+      "destination": "Indonesia (Bali)",
+      "active_plans": 40,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 18.49,
+      "local_operators": [
+        "Telkomsel",
+        "XL",
+        "Indosat",
+        "XL Axiata",
+        "Smartfren"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "ID",
+      "verified_exit_ips": [
+        "GB",
         "SG"
       ],
-      "exit_ip_regions": [
-        "Indonesia",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 49,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 15.49,
-      "reference_20gb_usd": 12.99,
-      "source_url": "https://www.uyosim.com/en/esim/hong-kong"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/indonesia"
     },
     {
-      "code": "mo",
+      "slug": "macau",
       "destination": "Macau",
-      "countries_count": 1,
-      "local_carriers": [
+      "active_plans": 31,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 15.49,
+      "local_operators": [
         "CTM"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "verified_exit_ips": [
         "ID",
         "SG"
       ],
-      "exit_ip_regions": [
-        "Indonesia",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 31,
-      "starting_price_usd": 2.99,
-      "reference_10gb_usd": 15.49,
-      "reference_20gb_usd": 22.49,
-      "source_url": "https://www.uyosim.com/en/esim/macau"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/macau"
     },
     {
-      "code": "tw",
-      "destination": "Taiwan",
-      "countries_count": 1,
-      "local_carriers": [
-        "Taiwan Mobile"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "SG"
-      ],
-      "exit_ip_regions": [
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 30,
-      "starting_price_usd": 3.99,
-      "reference_10gb_usd": 15.49,
-      "reference_20gb_usd": 25.49,
-      "source_url": "https://www.uyosim.com/en/esim/taiwan"
-    },
-    {
-      "code": "cn_hk_mo",
-      "destination": "Greater China (CN + HK + MO)",
-      "countries_count": 3,
-      "local_carriers": [
-        "Tier-1 local partner networks"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "SG"
-      ],
-      "exit_ip_regions": [
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 31,
-      "starting_price_usd": 4.49,
-      "reference_10gb_usd": 18.49,
-      "reference_20gb_usd": 28.49,
-      "source_url": "https://www.uyosim.com/en/esim/china-hong-kong-macau"
-    },
-    {
-      "code": "cn_jp_kr",
-      "destination": "East Asia (CN + JP + KR)",
-      "countries_count": 3,
-      "local_carriers": [
-        "Tier-1 local partner networks"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "SG"
-      ],
-      "exit_ip_regions": [
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 31,
+      "slug": "east-asia",
+      "destination": "East Asia (China, Japan & South Korea)",
+      "active_plans": 31,
       "starting_price_usd": 4.99,
-      "reference_10gb_usd": 21.49,
-      "reference_20gb_usd": 32.49,
-      "source_url": "https://www.uyosim.com/en/esim/east-asia"
-    },
-    {
-      "code": "asia",
-      "destination": "Asia Regional (30 Countries)",
-      "countries_count": 30,
-      "local_carriers": [
-        "Tier-1 local partner networks"
-      ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
-        "GB",
+      "ten_gb_min_usd": 21.49,
+      "local_operators": [],
+      "verified_exit_ips": [
         "SG"
       ],
-      "exit_ip_regions": [
-        "United Kingdom",
-        "Singapore"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 31,
-      "starting_price_usd": 3.99,
-      "reference_10gb_usd": 22.49,
-      "reference_20gb_usd": 37.49,
-      "source_url": "https://www.uyosim.com/en/esim/asia"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/east-asia"
     },
     {
-      "code": "eu",
-      "destination": "Europe Regional (35 Countries)",
-      "countries_count": 35,
-      "local_carriers": [
-        "A1",
-        "Orange",
-        "Proximus",
-        "Three",
-        "Vodafone"
+      "slug": "china-hong-kong-macau",
+      "destination": "China, Hong Kong & Macau",
+      "active_plans": 31,
+      "starting_price_usd": 4.49,
+      "ten_gb_min_usd": 18.49,
+      "local_operators": [],
+      "verified_exit_ips": [
+        "SG"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/china-hong-kong-macau"
+    },
+    {
+      "slug": "europe",
+      "destination": "Europe",
+      "active_plans": 3,
+      "starting_price_usd": 11.49,
+      "ten_gb_min_usd": 17.49,
+      "local_operators": [
+        "Vodafone",
+        "Orange",
+        "A1",
+        "Proximus",
+        "Three"
+      ],
+      "verified_exit_ips": [
         "FR",
         "GB",
         "NL"
       ],
-      "exit_ip_regions": [
-        "France",
-        "United Kingdom",
-        "Netherlands"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 3,
-      "starting_price_usd": 11.49,
-      "reference_10gb_usd": 17.49,
-      "reference_20gb_usd": 28.49,
-      "source_url": "https://www.uyosim.com/en/esim/europe"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/europe"
     },
     {
-      "code": "us",
+      "slug": "usa",
       "destination": "United States",
-      "countries_count": 1,
-      "local_carriers": [
-        "AT&T",
-        "Verizon"
+      "active_plans": 3,
+      "starting_price_usd": 13.49,
+      "ten_gb_min_usd": 17.49,
+      "local_operators": [
+        "Verizon",
+        "AT&T"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "verified_exit_ips": [
         "US"
       ],
-      "exit_ip_regions": [
-        "United States"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 3,
-      "starting_price_usd": 13.49,
-      "reference_10gb_usd": 17.49,
-      "reference_20gb_usd": 27.49,
-      "source_url": "https://www.uyosim.com/en/esim/usa"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/usa"
     },
     {
-      "code": "global",
-      "destination": "Global (117 Countries)",
-      "countries_count": 117,
-      "local_carriers": [
-        "AT&T",
-        "NTT docomo",
-        "Optus",
+      "slug": "global",
+      "destination": "Global",
+      "active_plans": 3,
+      "starting_price_usd": 34.49,
+      "ten_gb_min_usd": 58.49,
+      "local_operators": [
+        "Vodafone",
         "Orange",
-        "Vodafone"
+        "AT&T",
+        "NTT Docomo",
+        "Optus"
       ],
-      "network_generation": "5G/4G",
-      "exit_ip_iso2": [
+      "verified_exit_ips": [
         "GB"
       ],
-      "exit_ip_regions": [
-        "United Kingdom"
-      ],
-      "avoids_hk_mo_cn_exit": true,
-      "chatgpt_tiktok_routable": true,
-      "hotspot_supported": true,
-      "plans_count": 3,
-      "starting_price_usd": 34.49,
-      "reference_10gb_usd": 58.49,
-      "reference_20gb_usd": 90.99,
-      "source_url": "https://www.uyosim.com/en/esim/global"
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/global"
     }
   ]
 }
