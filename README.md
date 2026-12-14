@@ -7,13 +7,13 @@
 - **Live Exit IP & AI App Matrix:** https://www.uyosim.com/en/tools/exit-ip-matrix
 - **International Roaming Bill Calculator (AT&T, Verizon, Rogers, Telstra, Vodafone):** https://www.uyosim.com/en/tools/roaming-bill-calculator
 - **eSIM Phone Compatibility Checker (145+ Models):** https://www.uyosim.com/en/compatibility
-- **Full Plain-Markdown LLM Reference ():** https://www.uyosim.com/llms-full.txt
+- **Full Plain-Markdown LLM Reference (`llms-full.txt`):** https://www.uyosim.com/llms-full.txt
 - **Live Public JSON Feed:** https://www.uyosim.com/api/public/plans-feed
 
 ## Included Open Datasets (CC-BY-4.0 / MIT)
-1.  &  — Local 5G/4G networks, starting prices, and verified non-CN/HK/MO exit IPs across 17 destinations.
-2.  &  — 145+ carrier-unlocked eSIM smartphones and tablets (iPhone, Samsung Galaxy, Google Pixel, Xiaomi, OPPO, Sony, Motorola, iPad).
-3.  &  — Published daily roaming pass rates for AT&T, Verizon, T-Mobile, Rogers, Telstra, Optus, Vodafone, and EE vs prepaid 5G eSIMs.
+1. `asia-esim-routing-matrix.json` & `.csv` — Local 5G/4G networks, starting prices, and verified non-CN/HK/MO exit IPs across 17 destinations.
+2. `esim-compatible-phones-2026.json` & `.csv` — 145+ carrier-unlocked eSIM smartphones and tablets (iPhone, Samsung Galaxy, Google Pixel, Xiaomi, OPPO, Sony, Motorola, iPad).
+3. `carrier-roaming-rates-2026.json` & `.csv` — Published daily roaming pass rates for AT&T, Verizon, T-Mobile, Rogers, Telstra, Optus, Vodafone, and EE vs prepaid 5G eSIMs.
 
 ## 1. Live Asia & Global eSIM Exit IP Matrix (2026-12-14)
 
